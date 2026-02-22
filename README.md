@@ -17,6 +17,14 @@ The module also includes a **controller** that predicts per-frame exposure and c
 
 All processing is implemented as a differentiable CUDA kernel for efficient integration into training pipelines.
 
+## Requirements
+
+- **NVIDIA GPU with CUDA support** (required — there is no CPU or Metal fallback)
+- **CUDA Toolkit** and **NVCC** compiler
+- **Linux or Windows** (macOS is not supported — Apple dropped CUDA support and Apple Silicon has no NVIDIA GPU path)
+- Python >= 3.10
+- PyTorch with CUDA
+
 ## Adding PPISP as a Dependency
 
 This project will download and install additional third-party open source software projects. Review the license terms of these open source projects before use. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for a list of dependencies and their licenses.
